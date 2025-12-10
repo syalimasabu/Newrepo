@@ -1,1 +1,1 @@
-"new conflict repo" 
+"This is branchA" 
